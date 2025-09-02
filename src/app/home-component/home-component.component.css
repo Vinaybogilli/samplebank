@@ -1,0 +1,72 @@
+.example-spacer {
+  flex: 1 1 auto;
+}
+
+/* Toolbar styling */
+.navbar-noauth mat-toolbar {
+  background-color: #03045e;
+  padding: 0 20px;
+}
+
+.navbar-noauth mat-toolbar button {
+  color: white !important;
+}
+
+.navbar-noauth mat-toolbar span {
+  color: white !important;
+}
+
+/* Hero Section */
+.home-content {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.home-content h1 {
+  font-size: 3rem;
+  color: #03045e;
+  margin-bottom: 10px;
+}
+
+.home-content p {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.home-buttons button {
+  margin: 0 10px;
+}
+
+/* Features Section */
+.features-section {
+  text-align: center;
+  margin: 50px 20px;
+}
+
+.features-section h2 {
+  font-size: 2rem;
+  color: #03045e;
+  margin-bottom: 30px;
+}
+
+.features-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.feature-card {
+  width: 250px;
+  min-height: 180px;
+}
+
+/* Footer */
+.home-footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #03045e;
+  color: white;
+  margin-top: 50px;
+}

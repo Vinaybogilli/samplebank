@@ -1,0 +1,56 @@
+<form [formGroup]="customerForm" (ngSubmit)="saveCustomer()">
+
+  <div>
+    <label>Name</label>
+    <input formControlName="name" placeholder="Name">
+  </div>
+
+  <div>
+    <label>Email</label>
+    <input formControlName="email" placeholder="Email" readonly>
+  </div>
+
+  <div>
+    <label>Age</label>
+    <input formControlName="age" placeholder="Age">
+  </div>
+
+  <div>
+    <label>Account Type</label>
+    <select formControlName="accountType">
+      <option *ngFor="let type of accountTypes" [value]="type">{{ type }}</option>
+    </select>
+  </div>
+
+  <div>
+    <label>Phone</label>
+    <input formControlName="phoneNumber" placeholder="Phone">
+  </div>
+
+  <div>
+    <label>Address</label>
+    <input formControlName="address" placeholder="Address">
+  </div>
+
+  <div>
+    <label>Aadhar</label>
+    <input formControlName="aadharNumber" placeholder="Aadhar">
+  </div>
+
+  <div>
+    <label>PAN</label>
+    <input formControlName="panNumber" placeholder="PAN">
+  </div>
+
+  <div>
+    <label>KYC Status</label>
+    <select formControlName="kyc">
+      <option *ngFor="let status of kycStatuses" [value]="status">{{ status }}</option>
+    </select>
+  </div>
+
+  <button type="submit">
+    {{ customerExists ? 'Update Customer' : 'Add Customer' }}
+  </button>
+
+</form>
